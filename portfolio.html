@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" />
-    <link rel="stylesheet" href="styles.css?v=20261121e" />
+    <link rel="stylesheet" href="styles.css?v=20261129a" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -49,7 +49,7 @@
             <p class="page-intro-text">Photography and graphic design, organized by collection.</p>
           </div>
           <div class="filter-bar" role="group" aria-label="Filter the portfolio">
-            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All <span class="chip-count">40</span></button>
+            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All <span class="chip-count">41</span></button>
             <!--<button type="button" class="filter-chip" data-filter="events" aria-pressed="false">Events <span class="chip-count">7</span></button>
             <button type="button" class="filter-chip" data-filter="portraits" aria-pressed="false">Portraits <span class="chip-count">5</span></button>
             <button type="button" class="filter-chip" data-filter="sports" aria-pressed="false">Sports <span class="chip-count">4</span></button>
@@ -59,6 +59,7 @@
             <button type="button" class="filter-chip" data-filter="photography" aria-pressed="false">Photography <span class="chip-count">29</span></button>
             <button type="button" class="filter-chip" data-filter="graphics" aria-pressed="false">Graphics <span class="chip-count">8</span></button>
             <button type="button" class="filter-chip" data-filter="websites" aria-pressed="false">Websites <span class="chip-count">3</span></button>
+            <button type="button" class="filter-chip" data-filter="applications" aria-pressed="false">Applications <span class="chip-count">1</span></button>
           </div>
           <p id="filter-status" class="sr-only" aria-live="polite"></p>
         </div>
@@ -379,6 +380,20 @@
             </ul>
           </div>
         </section>
+
+        <section class="gallery-group" data-group="applications" aria-labelledby="applications-title">
+          <h2 id="applications-title" class="gallery-title">Applications</h2>
+          <div class="collection" id="applications" data-collection="applications">
+            <ul class="gallery gallery--websites gallery--apps">
+          <li>
+            <figure tabindex="0">
+              <img src="images/applications/smart-dashboard.jpg" width="1600" height="1003" loading="lazy" alt="Screenshot of a personal productivity dashboard app with a Work, Personal and All switcher, a sidebar menu, an Ask Claude bar, a clock, a weekly calendar, an upcoming meeting card, project progress, a task list, a tasks-finished tracker, a resources list, and a focus timer." />
+              <figcaption>Personal Dashboard</figcaption>
+            </figure>
+          </li>
+            </ul>
+          </div>
+        </section>
       </section>
     </main>
 
@@ -411,6 +426,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20261121e"></script>
+    <script src="script.js?v=20261129a"></script>
   </body>
 </html>

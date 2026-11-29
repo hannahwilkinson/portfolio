@@ -516,6 +516,7 @@ h4 { color: var(--ink); }
 /* Websites: full-page screenshots, so thumbnails show the top of the page (the viewer scrolls the whole page) */
 .gallery--websites { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .gallery.gallery--websites img { aspect-ratio: 1 / 1; object-position: top; }
+.gallery.gallery--apps img { aspect-ratio: auto; }
 .gallery figure {
   position: relative;
   overflow: hidden;
