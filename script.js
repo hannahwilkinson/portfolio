@@ -188,6 +188,33 @@ if (chips.length) {
   window.addEventListener('hashchange', fromHash);
 }
 
+// Portfolio: spotlight the work a resume link points to (portfolio.html?show=500-rising#websites)
+const showParam = new URLSearchParams(window.location.search).get('show');
+if (showParam && figures.length) {
+  const wanted = showParam.split(',').map((s) => s.trim()).filter(Boolean);
+  const targets = figures.filter((f) => {
+    const file = (f.querySelector('img').getAttribute('src') || '').split('/').pop().replace(/\.[a-z]+$/i, '');
+    return wanted.includes(file) && !f.closest('[hidden]');
+  });
+  // Drop ?show from the address so a refresh doesn't replay the effect
+  history.replaceState(null, '', window.location.pathname + window.location.hash);
+  if (targets.length) {
+    const root = document.documentElement;
+    targets.forEach((f) => f.classList.add('is-spotlight'));
+    root.classList.add('spotlight-on');
+    window.setTimeout(() => {
+      targets[0].scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+    }, 150);
+    // One item: open it larger once the page has arrived; several: just highlight them
+    if (targets.length === 1) window.setTimeout(() => targets[0].click(), reduceMotion ? 400 : 1400);
+    const clear = () => {
+      root.classList.remove('spotlight-on');
+      window.setTimeout(() => targets.forEach((f) => f.classList.remove('is-spotlight')), 600);
+    };
+    window.setTimeout(clear, targets.length === 1 ? 4500 : 5000);
+  }
+}
+
 // Contact page: "Copy" button
 const copyStatus = document.getElementById('copy-status');
 
