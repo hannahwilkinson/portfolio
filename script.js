@@ -189,7 +189,9 @@ if (chips.length) {
 }
 
 // Portfolio: spotlight the work a resume link points to (portfolio.html?show=500-rising#websites)
-const showParam = new URLSearchParams(window.location.search).get('show');
+const showParams = new URLSearchParams(window.location.search);
+const showParam = showParams.get('show');
+const showLabel = (showParams.get('from') || '').slice(0, 80); // the job the link came from
 if (showParam && figures.length) {
   const wanted = showParam.split(',').map((s) => s.trim()).filter(Boolean);
   const targets = figures.filter((f) => {
@@ -200,7 +202,7 @@ if (showParam && figures.length) {
   history.replaceState(null, '', window.location.pathname + window.location.hash);
   if (targets.length) {
     const root = document.documentElement;
-    targets.forEach((f) => f.classList.add('is-spotlight'));
+    targets.forEach((f) => { f.classList.add('is-spotlight'); f.dataset.spotlightLabel = showLabel || 'From my resume'; });
     root.classList.add('spotlight-on');
     window.setTimeout(() => {
       targets[0].scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
@@ -209,7 +211,7 @@ if (showParam && figures.length) {
     if (targets.length === 1) window.setTimeout(() => targets[0].click(), reduceMotion ? 400 : 1400);
     const clear = () => {
       root.classList.remove('spotlight-on');
-      window.setTimeout(() => targets.forEach((f) => f.classList.remove('is-spotlight')), 600);
+      window.setTimeout(() => targets.forEach((f) => { f.classList.remove('is-spotlight'); delete f.dataset.spotlightLabel; }), 600);
     };
     window.setTimeout(clear, targets.length === 1 ? 4500 : 5000);
   }
