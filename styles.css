@@ -423,6 +423,11 @@ h4 { color: var(--ink); }
 .card dd { margin: 0; font-size: 0.98rem; }
 .card dd a { text-decoration-color: rgba(0, 40, 85, 0.3); text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
 .card dd a:hover { color: var(--gold-text); text-decoration-color: var(--gold); }
+.card dd.card-link { margin-top: 0.9rem; font-weight: 600; }
+.card dd.card-link a::after, .role-links a::after { content: "\2192"; margin-left: 0.35em; }
+.role p.role-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.9rem 0 0; }
+.role-links a { display: inline-flex; align-items: center; padding: 0.35rem 0.8rem; font-size: 0.85rem; font-weight: 600; color: var(--navy); text-decoration: none; background: #fff; border: 1px solid var(--line); border-radius: 999px; transition: border-color 0.2s, color 0.2s, transform 0.2s; }
+.role-links a:hover, .role-links a:focus-visible { color: var(--gold-text); border-color: var(--gold); transform: translateY(-1px); }
 
 /* Skills at a glance: grouped tiles with pill tags */
 .skill-board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
