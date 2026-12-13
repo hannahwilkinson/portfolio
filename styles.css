@@ -562,6 +562,8 @@ h4 { color: var(--ink); }
 }
 .gallery figure:hover figcaption, .gallery figure:focus-visible figcaption { opacity: 1; transform: none; }
 @media (hover: none) { .gallery figcaption { opacity: 1; transform: none; } }
+/* Hover captions turned off for now; delete this line to bring them back */
+.gallery figcaption, .lb-title { display: none; }
 
 /* Lightbox */
 .lightbox {
