@@ -523,6 +523,13 @@ h4 { color: var(--ink); }
   .gallery:not(.gallery--graphics):not(.gallery--websites):has(> li:first-child:nth-last-child(3n+3)) > li:first-child > figure, .gallery:not(.gallery--graphics):not(.gallery--websites):has(> li:first-child:nth-last-child(3n+7)) > li:first-child > figure, .gallery:not(.gallery--graphics):not(.gallery--websites):has(> li:first-child:nth-last-child(3n+5)) > li:first-child > figure { position: absolute; inset: 0; }
   .gallery:not(.gallery--graphics):not(.gallery--websites):has(> li:first-child:nth-last-child(3n+3)) > li:first-child img, .gallery:not(.gallery--graphics):not(.gallery--websites):has(> li:first-child:nth-last-child(3n+7)) > li:first-child img, .gallery:not(.gallery--graphics):not(.gallery--websites):has(> li:first-child:nth-last-child(3n+5)) > li:first-child img { height: 100%; aspect-ratio: auto; }
 }
+/* A landscape photo marked is-wide sharing a row with two is-tall photos: it takes half the row and fills the row height */
+@media (min-width: 908px) {
+  .gallery:not(.gallery--graphics):not(.gallery--websites) > li.is-wide { position: relative; grid-column: span 6; }
+  .gallery:not(.gallery--graphics):not(.gallery--websites) > li.is-wide > figure { position: absolute; inset: 0; }
+  .gallery:not(.gallery--graphics):not(.gallery--websites) > li.is-wide img { height: 100%; aspect-ratio: auto; }
+  .gallery:not(.gallery--graphics):not(.gallery--websites) > li.is-wide ~ li.is-tall { grid-column: span 3; }
+}
 /* Vertical photos marked is-tall show taller (3:4) so less is cropped, on desktop and phones */
 @media (min-width: 908px), (max-width: 599px) { .gallery > li.is-tall img { aspect-ratio: 3 / 4; } }
 /* Tablets: two columns instead of one big column */
