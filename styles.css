@@ -491,6 +491,19 @@ h4 { color: var(--ink); }
 .filter-chip[aria-pressed="true"] { color: var(--white); background: var(--navy); }
 .chip-count { min-width: 1.4rem; padding: 0.2rem 0.4rem; font-size: 0.72rem; font-weight: 700; text-align: center; color: var(--muted); background: rgba(0, 40, 85, 0.08); border-radius: 999px; }
 .filter-chip[aria-pressed="true"] .chip-count { color: var(--navy-deep); background: var(--gold); }
+/* Filter look v2: editorial tabs (a thin rule with a gold underline on the chosen one, counts as small raised numbers).
+   To go back to the rounded pill bar, delete this block. */
+.page-hero--portfolio .filter-bar { gap: 0 1.9rem; padding: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none; }
+.page-hero--portfolio .filter-chip { position: relative; align-items: flex-start; gap: 0.2rem; padding: 0.35rem 0 0.85rem; font: 500 1.02rem/1.2 var(--font-body); color: var(--muted); border-radius: 0; transition: color 0.2s; }
+.page-hero--portfolio .filter-chip::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; border-radius: 3px 3px 0 0; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform 0.35s var(--ease); }
+.page-hero--portfolio .filter-chip:hover { color: var(--navy); background: none; }
+.page-hero--portfolio .filter-chip:hover::after { transform: scaleX(0.35); }
+.page-hero--portfolio .filter-chip[aria-pressed="true"] { color: var(--navy); font-weight: 600; background: none; }
+.page-hero--portfolio .filter-chip[aria-pressed="true"]::after { transform: scaleX(1); }
+.page-hero--portfolio .filter-chip:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 4px; }
+.page-hero--portfolio .chip-count { min-width: 0; padding: 0; font: 600 0.7rem/1 var(--font-body); color: var(--muted); background: none; border-radius: 0; opacity: 0.8; }
+.page-hero--portfolio .filter-chip[aria-pressed="true"] .chip-count { color: var(--gold-text); background: none; opacity: 1; }
+@media (max-width: 600px) { .page-hero--portfolio .filter-bar { gap: 0 1.4rem; margin-inline: 0; border-radius: 0; } }
 
 /* Collections */
 /* Space between sections only when a visible section sits above (so a filtered section starts at the top) */
