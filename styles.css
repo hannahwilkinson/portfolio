@@ -318,6 +318,15 @@ h4 { color: var(--ink); }
   transition: background 0.2s, border-color 0.2s, transform 0.2s var(--ease);
 }
 .jump-links a:hover { background: var(--gold-soft); border-color: var(--gold); transform: translateY(-1px); }
+/* Jump links v2: editorial tabs like the Portfolio filters (thin rule, gold underline grows on hover).
+   To go back to the rounded buttons, delete this block. */
+.jump-links { gap: 0 1.6rem; width: fit-content; max-width: 100%; margin-top: 2rem; border-bottom: 1px solid var(--line); }
+.jump-links a { position: relative; padding: 0.35rem 0 0.85rem; font-size: 1rem; color: var(--muted); background: none; border: 0; border-radius: 0; white-space: nowrap; transition: color 0.2s; }
+.jump-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; border-radius: 3px 3px 0 0; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform 0.35s var(--ease); }
+.jump-links a:hover, .jump-links a:focus-visible { color: var(--navy); background: none; transform: none; }
+.jump-links a:hover::after, .jump-links a:focus-visible::after { transform: scaleX(1); }
+.jump-links a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 4px; }
+@media (max-width: 760px) { .jump-links { flex-wrap: nowrap; overflow-x: auto; width: auto; scrollbar-width: none; } .jump-links::-webkit-scrollbar { display: none; } }
 
 /* ---------- Resume ---------- */
 .page-resume .section { padding-top: 4rem; padding-bottom: 1rem; }
