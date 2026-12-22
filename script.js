@@ -217,6 +217,20 @@ if (showParam && figures.length) {
   }
 }
 
+// Handwritten notes beside collection titles write themselves in when they scroll into view
+const scriptTags = document.querySelectorAll('.script-tag');
+if (scriptTags.length && 'IntersectionObserver' in window && !reduceMotion) {
+  const writeObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.remove('is-pending');
+      entry.target.classList.add('is-written');
+      writeObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -10% 0px' });
+  scriptTags.forEach((tag) => { tag.classList.add('is-pending'); writeObserver.observe(tag); });
+}
+
 // Contact page: "Copy" button
 const copyStatus = document.getElementById('copy-status');
 
