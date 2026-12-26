@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Hannah Wilkinson | Business card</title>
+    <meta name="description" content="Hannah Wilkinson: Professional Technologist and Digital Media Creator. Save my contact or scan the code." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#001b3a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="My Card" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap" />
+    <style>
+      :root { --navy: #002855; --navy-deep: #001b3a; --navy-soft: #0b3a6e; --gold: #eaaa00; --cream: #faf7f2; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; min-height: 100%; }
+      body { min-height: 100dvh; display: grid; place-items: center; padding: max(24px, env(safe-area-inset-top)) 18px max(24px, env(safe-area-inset-bottom)); font: 400 16px/1.45 Inter, -apple-system, system-ui, sans-serif; color: #fff; background: radial-gradient(120% 80% at 15% 0%, #0b3a6e 0%, #001b3a 55%, #00122a 100%); }
+      main { width: 100%; max-width: 400px; }
+      .card { position: relative; overflow: hidden; border-radius: 26px; padding: 26px 24px 24px; background: linear-gradient(160deg, #0b3a6e 0%, #002855 45%, #001b3a 100%); box-shadow: 0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.08); }
+      .card::before { content: ""; position: absolute; inset: 0 0 auto; height: 5px; background: linear-gradient(90deg, #eaaa00, #ffd66b, #eaaa00); }
+      .card::after { content: ""; position: absolute; right: -80px; top: -80px; width: 220px; height: 220px; border-radius: 50%; border: 1px solid rgba(234,170,0,.18); box-shadow: 0 0 0 28px rgba(234,170,0,.04); pointer-events: none; }
+      .top { display: flex; align-items: center; justify-content: space-between; }
+      .mark { display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid var(--gold); border-radius: 12px; font: 600 17px/1 Fraunces, Georgia, serif; color: var(--gold); letter-spacing: .02em; }
+      .kicker { font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+      .who { display: flex; align-items: center; gap: 16px; margin-top: 22px; }
+      .who img { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); flex: none; }
+      h1 { margin: 0; font: 600 27px/1.1 Fraunces, Georgia, serif; letter-spacing: -.01em; }
+      .role { margin: 6px 0 0; font-size: 14px; color: rgba(255,255,255,.82); }
+      .rule { height: 1px; margin: 20px 0 6px; background: linear-gradient(90deg, rgba(234,170,0,.9), rgba(234,170,0,.15)); }
+      dl { margin: 0; }
+      .row { display: grid; grid-template-columns: 78px 1fr; align-items: baseline; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+      .row:last-child { border-bottom: 0; }
+      dt { font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+      dd { margin: 0; min-width: 0; }
+      dd a { color: #fff; text-decoration: none; overflow-wrap: break-word; font-weight: 500; font-size: 15px; }
+      dd a:hover, dd a:focus-visible { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+      .scan { display: flex; align-items: center; gap: 16px; margin-top: 18px; padding: 14px; border-radius: 18px; background: rgba(255,255,255,.06); }
+      .qr { flex: none; width: 112px; height: 112px; padding: 9px; border-radius: 14px; background: #fff; }
+      .qr svg { display: block; width: 100%; height: 100%; }
+      .scan p { margin: 0; font-size: 14px; color: rgba(255,255,255,.85); }
+      .scan strong { display: block; margin-bottom: 2px; font-size: 15px; color: #fff; }
+      .actions { display: grid; gap: 10px; margin-top: 16px; }
+      .btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 14px; font-weight: 600; font-size: 15px; text-decoration: none; }
+      .btn-gold { background: var(--gold); color: var(--navy-deep); }
+      .btn-wallet { background: #000; color: #fff; border: 1px solid rgba(255,255,255,.25); }
+      .btn:focus-visible, a:focus-visible { outline: 3px solid #ffd66b; outline-offset: 3px; }
+      .hint { margin: 14px 4px 0; font-size: 13px; color: rgba(255,255,255,.7); text-align: center; }
+      .hint[hidden] { display: none; }
+      @media (prefers-reduced-motion: no-preference) { .card { animation: rise .5s ease-out both; } @keyframes rise { from { opacity: 0; transform: translateY(12px) scale(.985); } } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article class="card" aria-label="Hannah Wilkinson's business card">
+        <div class="top"><span class="mark" aria-hidden="true">HW</span><span class="kicker">Business card</span></div>
+        <div class="who">
+          <img src="images/about/hannah-headshot.jpg" alt="Hannah Wilkinson" width="76" height="76" />
+          <div>
+            <h1>Hannah Wilkinson</h1>
+            <p class="role">Professional Technologist and Digital Media Creator</p>
+          </div>
+        </div>
+        <div class="rule" aria-hidden="true"></div>
+        <dl>
+          <div class="row"><dt>Email</dt><dd><a href="mailto:hannahgracewvu@gmail.com">hannahgracewvu@gmail.com</a></dd></div>
+          <div class="row"><dt>Phone</dt><dd><a href="tel:5714980743">(571) 498-0743</a></dd></div>
+          <div class="row"><dt>Website</dt><dd><a href="https://hannahwilkinson.github.io/portfolio/" target="_blank" rel="noopener">hannahwilkinson.github.io/<wbr>portfolio<span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"> (opens in a new tab)</span></a></dd></div>
+          <div class="row"><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/hannahwilkinson0926" target="_blank" rel="noopener">linkedin.com/<wbr>in/<wbr>hannahwilkinson0926<span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"> (opens in a new tab)</span></a></dd></div>
+        </dl>
+        <div class="scan">
+          <div class="qr"><svg role="img" aria-label="QR code that opens this card" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path fill="#ffffff" d="M0 0h33v33H0z"/><path stroke="#002855" d="M0 0.5h7m4 0h3m2 0h6m1 0h1m2 0h7M0 1.5h1m5 0h1m2 0h2m3 0h3m3 0h1m5 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h3m3 0h3m2 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h2m3 0h3m1 0h1m4 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h2m1 0h1m4 0h4m2 0h2m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h2m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h2m1 0h2m2 0h2m2 0h1m1 0h1m1 0h1M0 8.5h1m1 0h5m4 0h3m1 0h3m2 0h1m1 0h3m1 0h5M1 9.5h2m1 0h1m5 0h1m2 0h1m2 0h1m1 0h6m2 0h2m1 0h2m1 0h1M0 10.5h2m3 0h2m1 0h2m2 0h1m1 0h2m1 0h2m2 0h2m1 0h2m2 0h1m1 0h1M0 11.5h2m7 0h2m1 0h1m2 0h1m3 0h5m2 0h1m1 0h5M0 12.5h3m3 0h3m1 0h3m3 0h2m1 0h2m1 0h4m1 0h3m1 0h2M0 13.5h1m3 0h2m1 0h3m2 0h2m2 0h9m1 0h1m2 0h1m1 0h2M0 14.5h2m1 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h3m1 0h1m1 0h1M0 15.5h1m2 0h3m2 0h3m1 0h2m1 0h1m2 0h2m1 0h3m1 0h2m2 0h2M0 16.5h2m4 0h3m1 0h2m5 0h2m3 0h4m1 0h3m2 0h1M0 17.5h3m1 0h1m2 0h1m1 0h2m1 0h1m3 0h1m1 0h4m1 0h1m2 0h2m1 0h2m1 0h1M1 18.5h1m1 0h1m2 0h1m3 0h3m2 0h1m2 0h1m1 0h1m3 0h5m1 0h2M0 19.5h1m4 0h1m5 0h1m1 0h1m1 0h2m4 0h3m1 0h7M1 20.5h3m1 0h4m2 0h1m1 0h3m1 0h1m1 0h2m1 0h4m2 0h2m2 0h1M0 21.5h1m1 0h1m4 0h1m8 0h2m1 0h2m2 0h1m2 0h1m3 0h1m1 0h1M0 22.5h1m1 0h1m1 0h1m1 0h5m2 0h3m1 0h1m2 0h2m4 0h3m1 0h2M0 23.5h1m2 0h1m3 0h1m8 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h1M0 24.5h1m1 0h2m1 0h2m3 0h3m3 0h2m4 0h7m2 0h2M8 25.5h2m3 0h1m2 0h1m1 0h3m3 0h1m3 0h1m1 0h1m1 0h1M0 26.5h7m5 0h7m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2M0 27.5h1m5 0h1m1 0h1m1 0h2m3 0h1m2 0h2m1 0h4m3 0h3m1 0h1M0 28.5h1m1 0h3m1 0h1m1 0h2m7 0h1m1 0h1m2 0h1m1 0h6m1 0h2M0 29.5h1m1 0h3m1 0h1m1 0h4m2 0h1m3 0h3m2 0h3m2 0h2m1 0h2M0 30.5h1m1 0h3m1 0h1m1 0h2m4 0h2m1 0h1m3 0h2m1 0h1m1 0h2m1 0h1M0 31.5h1m5 0h1m4 0h1m1 0h4m2 0h3m3 0h2m1 0h3M0 32.5h7m1 0h3m2 0h3m1 0h1m1 0h1m2 0h3m2 0h1m1 0h1m1 0h1"/></svg>
+</div>
+          <p><strong>Scan to save my contact</strong>Point a phone camera here to open this card.</p>
+        </div>
+      </article>
+      <div class="actions">
+        <a class="btn btn-gold" href="Hannah-Wilkinson.vcf" download="Hannah-Wilkinson.vcf">Save my contact</a>
+      </div>
+      <p class="hint" id="hint" hidden>Keep this card handy: tap Share, then Add to Home Screen.</p>
+    </main>
+    <script>
+      // The Home Screen tip shows on an iPhone or iPad in Safari, not once the card is opened from the Home Screen.
+      var ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (ios && !navigator.standalone) document.getElementById('hint').hidden = false;
+    </script>
+  </body>
+</html>
